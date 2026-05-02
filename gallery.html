@@ -1,0 +1,69 @@
+<html>
+    <head>
+        <title>
+Portfolio Website
+        </title>
+        <style>
+            .topnav{
+                overflow:  hidden;
+                background-color: #333;
+            }
+            .topnav a{
+                float: left;
+                color: chartreuse;
+                padding: 10px;
+                text-align: center;
+                text-decoration: underline;
+                font-size: 18px;
+                
+            }
+            .topnav a:hover{
+                background-color: coral;
+                color:white;
+            }
+            .topnav a.active{
+                background-color: yellowgreen;
+                color: white;
+            }
+            h1{
+                text-align: center;
+                color: chartreuse;
+                text-shadow: 2px 2px 5px rgb(0, 0, 0);
+            }
+            .one{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+               
+                margin-top: 50px;
+            }
+            .image{
+                
+                margin:  10px;
+                border-radius: 20px;
+                border:5px solid crimson;
+                display: none; 
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a  href="index.html">Home</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+              <a class="active" href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <h1>Favorite Places</h1>
+        <div class="one">
+            <img src="golden temple.jpg" class="image" alt="Image 1" width="600" height="400">
+            <img src="philip island.jpg" class="image" alt="Image 2" width="600" height="400">
+            <img src="luna park.avif" class="image" alt="Image 3" width="600" height="400">
+            <img src="mebourne zoo.webp" class="image" alt="Image 4" width="600" height="400">
+        </div>
+      <script src="script.js">
+        
+      </script>
+    </body>
+</html>
